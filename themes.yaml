@@ -7,14 +7,13 @@ timeline: switch
 themes:
   - name: Words for family
     color: '#0b4f6c'
-    papers: [passmore2026kinbank, kushnick2026explaining, passmore2023kinbank, passmore2023global,
+    papers: [kushnick2026explaining, passmore2023kinbank, passmore2023global,
              passmore2021kin, passmore2021kinshipsex, passmore2021kinshipgeneration, passmore2021ego,
-             passmore2020no, racz2020social, racz2019usage, passmore2018phylogenetic]
+             passmore2020no, racz2020social, racz2019usage]
   - name: How languages differ
     color: '#5f8a3a'
     papers: [passmore2025scientific, passmore2025english, barth2025talk, passmore2025everett,
-             carroll2024phylogeny, shcherbakova2024sociedades, shcherbakova2023societies,
-             skirgaard2023grambank, skirgaard2023grambankcode, roberts2020chield]
+             shcherbakova2023societies, skirgaard2023grambank, roberts2020chield]
   - name: Culture, history and change
     color: '#8a5a9e'
     papers: [youngblood2026simulation, passmore2025trait, passmore2022weird, watts2020text,
