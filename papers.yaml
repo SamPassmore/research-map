@@ -10,16 +10,6 @@ papers:
 
   # --- Kinship terminology -------------------------------------------------------------------------
 
-  - key: passmore2026kinbank
-    title: "Kinbank v1.2: A global database of kinship terminology"
-    handle: Kinbank v1.2
-    authors: [Sam Passmore, Keira Mullan]
-    year: 2026
-    status: working
-    venue: Working paper
-    url: ""
-    abstract: ""
-
   - key: kushnick2026explaining
     title: "Explaining the decline of impal marriage among the Karo: an epidemiological approach"
     handle: Decline of impal marriage among the Karo
@@ -105,15 +95,6 @@ papers:
     authors: [Péter Rácz, Sam Passmore, Catherine Sheard, Fiona M. Jordan]
     year: 2019
     venue: Royal Society Open Science
-    url: ""
-    abstract: ""
-
-  - key: passmore2018phylogenetic
-    title: "A phylogenetic review of kinship terminology determinants"
-    handle: Phylogenetic review of kinship terminology
-    authors: [Sam Passmore, Fiona M. Jordan]
-    year: 2018
-    venue: Conference proceedings (venue not recorded)
     url: ""
     abstract: ""
 
@@ -211,24 +192,6 @@ papers:
     url: ""
     abstract: ""
 
-  - key: carroll2024phylogeny
-    title: "A Phylogeny of Yam Languages"
-    authors: [Mae J. Carroll, Sam Passmore, Christian Döhler, Nicholas Evans]
-    year: 2024
-    status: working
-    venue: Working paper
-    url: ""
-    abstract: ""
-
-  - key: shcherbakova2024sociedades
-    title: "As sociedades de estranhos não falam línguas menos complexas"
-    handle: Sociedades de estranhos (Portuguese translation)
-    authors: [Olena Shcherbakova, Susanne Maria Michaelis, Hannah J. Haynie, Sam Passmore, Volker Gast, Russell D. Gray, Simon J. Greenhill, Damián E. Blasi, Hedvig Skirgård]
-    year: 2024
-    venue: Revista Virtual de Estudos da Linguagem (ReVEL)
-    url: ""
-    abstract: ""
-
   - key: shcherbakova2023societies
     title: "Societies of strangers do not speak less complex languages"
     handle: Societies of strangers
@@ -244,15 +207,6 @@ papers:
     authors: [Hedvig Skirgård, Hannah J. Haynie, Damián E. Blasi, Harald Hammarström, Jeremy Collins, Jay J. Latarche, Jakob Lesage, Tobias Weber, Alena Witzlack-Makarevich, Sam Passmore, et al.]
     year: 2023
     venue: Science Advances
-    url: ""
-    abstract: ""
-
-  - key: skirgaard2023grambankcode
-    title: "grambank/grambank-analysed: grambank-analysed v1.0"
-    handle: grambank-analysed v1.0 (code)
-    authors: [Hedvig Skirgård, Hannah J. Haynie, Damián E. Blasi, Sam Passmore, Angela Chira, Luke Maurits, Russell Dinnage, Robert Forkel, Simon J. Greenhill, Johannes Englisch]
-    year: 2023
-    venue: Zenodo
     url: ""
     abstract: ""
 
