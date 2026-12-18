@@ -29,9 +29,6 @@ cut: []
 
 # add: pairs that belong together whatever their abstracts say
 add:
-  - [passmore2023kinbank, passmore2026kinbank, two versions of the Kinbank database]
-  - [shcherbakova2023societies, shcherbakova2024sociedades, same paper in Portuguese translation]
-  - [skirgaard2023grambank, skirgaard2023grambankcode, Grambank paper and its analysis code]
   - [passmore2024global, passmore2023exceptions, global musical diversity]
   - [passmore2022weird, watts2020text, religion and Western worldviews]
 
