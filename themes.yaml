@@ -1,44 +1,40 @@
-# Your themes: the groups you see your work in. Name them yourself; every paper in papers.yaml goes
-# into exactly one theme. Two to six themes read best. List related themes next to each other: the
-# map places them in this order around a ring.
-#
-#   name     the theme's name, shown on the map
-#   color    optional; a default color is used if you leave it out
-#   papers   the keys of its papers (from papers.yaml)
-#   also     optional, with layout: overlap only: papers from another theme that belong here too
-#
-# layout: bubbles (the default) draws each theme as its own bubble.
-#         overlap draws two or three themes as overlapping circles. A paper listed under also: of a
-#         second theme sits where the two circles overlap; its home theme (where it is under papers:)
-#         sets its color. See examples/overlap-themes.yaml.
-# timeline: switch (the default): Map and Timeline links swap the two views.
-#           beside: on a wide screen, the map and the timeline sit side by side.
+# Sam Passmore: themes for the research map. Every paper in papers.yaml is in exactly one theme.
+# Order around the ring: family words sit next to language diversity, which sits next to culture
+# and history, which sits next to music.
 layout: bubbles
 timeline: switch
 
 themes:
-  - name: Survey methods
+  - name: Words for family
     color: '#0b4f6c'
-    papers: [placeholder2026satisficing, placeholder2025weighting, placeholder2024nonresponse, placeholder2023list,
-             placeholder2021mode, placeholder2019attention, placeholder2017panel, placeholder2015social]
-  - name: Elections and turnout
+    papers: [passmore2026kinbank, kushnick2026explaining, passmore2023kinbank, passmore2023global,
+             passmore2021kin, passmore2021kinshipsex, passmore2021kinshipgeneration, passmore2021ego,
+             passmore2020no, racz2020social, racz2019usage, passmore2018phylogenetic]
+  - name: How languages differ
     color: '#5f8a3a'
-    papers: [placeholder2026mail, placeholder2025registration, placeholder2024polling, placeholder2022validated,
-             placeholder2020wait, placeholder2018reminders, placeholder2016local]
-  - name: Climate opinion
+    papers: [passmore2025scientific, passmore2025english, barth2025talk, passmore2025everett,
+             carroll2024phylogeny, shcherbakova2024sociedades, shcherbakova2023societies,
+             skirgaard2023grambank, skirgaard2023grambankcode, roberts2020chield]
+  - name: Culture, history and change
+    color: '#8a5a9e'
+    papers: [youngblood2026simulation, passmore2025trait, passmore2022weird, watts2020text,
+             sookias2018deep, matthews2016shared, atkinson2016cultural]
+  - name: Music around the world
     color: '#c2563f'
-    papers: [placeholder2026heat, placeholder2025carbon, placeholder2024weather, placeholder2023trust, placeholder2021local,
-             placeholder2019measuring]
+    papers: [passmore2024global, passmore2023exceptions, shilton2023group, mcbride2023convergent,
+             wood2022global, savage2022sequence]
 
-# Links come from the words papers share. Fix them by hand where the words mislead (all optional).
-#
-# cut: links to leave out, because two papers share words but not a topic
-cut:
-  - [placeholder2018reminders, placeholder2021local]      # both say "local", nothing more
+# Links come from the words papers share. Abstracts are still empty in papers.yaml, so word-based
+# links cannot yet be checked; review cut: once abstracts are in.
+cut: []
 
-# add: links to add, because two papers belong together though their words differ: [paper, paper, why]
+# add: pairs that belong together whatever their abstracts say
 add:
-  - [placeholder2017panel, placeholder2022validated, measuring turnout in surveys]
+  - [passmore2023kinbank, passmore2026kinbank, two versions of the Kinbank database]
+  - [shcherbakova2023societies, shcherbakova2024sociedades, same paper in Portuguese translation]
+  - [skirgaard2023grambank, skirgaard2023grambankcode, Grambank paper and its analysis code]
+  - [passmore2024global, passmore2023exceptions, global musical diversity]
+  - [passmore2022weird, watts2020text, religion and Western worldviews]
 
-# ignore_words: words so common in your field that they say nothing about topic
-ignore_words: [survey, surveys, respondents, effects, people]
+# ignore_words: words common across all four themes that say little about topic
+ignore_words: [evolution, evolutionary, cultural, culture, global, cross-cultural, diversity]
