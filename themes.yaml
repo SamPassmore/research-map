@@ -31,6 +31,14 @@ cut: []
 add:
   - [passmore2024global, passmore2023exceptions, global musical diversity]
   - [passmore2022weird, watts2020text, religion and Western worldviews]
+  - [shcherbakova2023societies, racz2020social, social scale and complexity]
+  - [skirgaard2023grambank, passmore2023kinbank, global linguistic databases]
+  - [wood2022global, passmore2023kinbank, open global databases]
+  - [passmore2024global, skirgaard2023grambank, genealogical signal in diversity]
+  - [passmore2025trait, passmore2024global, heritage of traits on phylogenies]
+  - [passmore2023exceptions, passmore2020no, universals and exceptions]
+  - [youngblood2026simulation, savage2022sequence, innovation and copying in cultural change]
+  - [youngblood2026simulation, kushnick2026explaining, how cultural practices spread]
 
 # ignore_words: words common across all four themes that say little about topic
 ignore_words: [evolution, evolutionary, cultural, culture, global, cross-cultural, diversity]
